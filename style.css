@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;background:#ebe5d5;color:#201f1a;font:1.15rem/1.7 "Cormorant Garamond",Garamond,serif}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.5rem 6vw}
+a{color:inherit}
+header a{text-decoration:none}
+.logo{font-size:1.8rem;letter-spacing:.2em}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem}
+nav a{border-bottom:1px solid #2f5a3c}
+main{max-width:44rem;margin:auto;padding:2rem 1.25rem 4rem}
+h1,h2{color:#2f5a3c;font-weight:500;line-height:1.2}
+h1{font-size:2.8rem;text-align:center}
+.btn{display:inline-block;background:#2f5a3c;color:#ebe5d5;padding:.3rem 1.3rem;border-radius:2rem;text-decoration:none}
+details{border-bottom:1px solid #c4bca8;padding:.8rem 0}
+summary{cursor:pointer;font-size:1.5rem}
+blockquote{margin:2rem 0;text-align:center;font-style:italic;font-size:1.6rem}
+.intro{text-align:center}
+.trail{position:relative;margin-top:2rem}
+.trail>svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#2f5a3c;stroke-width:1.5}
+.trail path{vector-effect:non-scaling-stroke}
+.stop{position:relative;display:flex;align-items:center;gap:1.5rem;margin:0 0 5rem;text-decoration:none}
+.stop:nth-of-type(even){flex-direction:row-reverse;text-align:right}
+.stop i{flex:0 0 46%;aspect-ratio:4/3;display:grid;place-items:center;background:#d8d0bc;border-radius:1.5rem;font-size:1rem;transition:transform .3s}
+.stop:nth-of-type(even) i{aspect-ratio:1;border-radius:50%}
+.stop:hover i{transform:scale(1.04)}
+.stop b{color:#2f5a3c;display:block;font-size:1.7rem;font-weight:500}
+.stop span{background:#ebe5d5}
+.stop:nth-of-type(3n+1)::after{content:"";position:absolute;width:3rem;height:3rem;border-radius:50%;background:#9a4f37;left:42%;bottom:-1rem}
+body{font:1rem/1.7 "Work Sans",sans-serif}h1,h2,summary,.stop b,blockquote,.logo{font-family:"Instrument Serif",serif;font-weight:400}h1{font-size:clamp(3.5rem,12vw,6rem);line-height:.95;text-transform:uppercase}.intro h1::before{content:"Meet";display:block;text-transform:none;font-style:italic}nav{font-size:.85rem;text-transform:uppercase;letter-spacing:.1em}.stop b{font-size:2rem;line-height:1.1;margin-bottom:.4rem}
+.logo{font-family:"Nothing You Could Do",cursive;letter-spacing:0;text-transform:none}nav,.stop span,.intro p,.btn{font-family:"DM Mono",monospace;font-size:.85rem}.stop b{font-family:"Instrument Serif",serif}.intro p:has(em){font:2.2rem/1.15 "Instrument Serif",serif}mark{background:#f3d9cd;color:inherit;font-style:italic}.sticker{display:inline-block;border:3px double;border-radius:50%;padding:.8rem 1.4rem;transform:rotate(-6deg)}
